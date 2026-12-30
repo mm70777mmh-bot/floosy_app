@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "فلوسي راحت فين؟",
+    "slug": "floosy-app",
+    "version": "1.0.0",
+    "owner": "mm7070",
+    "orientation": "portrait",
+    "android": { "package": "com.mm7070.floosy" },
+    "ios": { "bundleIdentifier": "com.mm7070.floosy" }
+  }
+}
